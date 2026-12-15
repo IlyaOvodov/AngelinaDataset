@@ -93,8 +93,20 @@ More tools for handling this dataset can be found at [Angelina Braille Reader](h
 - 26.11.2020 - release 1.0.
 - 29.05.2023 - release 1.1. Test set of 50 random user images added.  CSV annotation format and annotation handling scripts added.
 
+## License
 
-# Citation
+This dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org).
+
+You are free to:
+* **Share** — copy and redistribute the material in any medium or format for any purpose, even commercially.
+* **Adapt** — remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+* **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+
+See the [LICENSE](./LICENSE) file for the full license text.
+
+## Citation
 
 Ovodov, Ilya G. _"Optical Braille Recognition Using Object Detection Neural Network."_ Proceedings of the IEEE/CVF International Conference on Computer Vision. 2021.
 
